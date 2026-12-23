@@ -8,9 +8,9 @@
 
 | 系统           | 下载                                                                                                                            | 使用方式                             |
 | -------------- | ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------ |
-| Apple 芯片 Mac | [macOS arm64](https://github.com/wma17/xiaozhu-browser-r/releases/download/v0.1.1/XiaozhuBrowser-R-0.1.1-macOS-arm64.dmg)       | 打开 dmg，把应用拖到“应用程序”       |
-| Windows x64    | [安装程序](https://github.com/wma17/xiaozhu-browser-r/releases/download/v0.1.1/XiaozhuBrowser-R-0.1.1-Windows-x64-Setup.exe)    | 双击安装到当前用户目录               |
-| Windows x64    | [免安装版](https://github.com/wma17/xiaozhu-browser-r/releases/download/v0.1.1/XiaozhuBrowser-R-0.1.1-Windows-x64-Portable.zip) | 解压全部文件后运行“小竹浏览器-R.exe” |
+| Apple 芯片 Mac | [macOS arm64](https://github.com/wma17/xiaozhu-browser-r/releases/download/v0.1.7/XiaozhuBrowser-R-0.1.7-macOS-arm64.dmg)       | 打开 dmg，把应用拖到“应用程序”       |
+| Windows x64    | [安装程序](https://github.com/wma17/xiaozhu-browser-r/releases/download/v0.1.7/XiaozhuBrowser-R-0.1.7-Windows-x64-Setup.exe)    | 双击安装到当前用户目录               |
+| Windows x64    | [免安装版](https://github.com/wma17/xiaozhu-browser-r/releases/download/v0.1.7/XiaozhuBrowser-R-0.1.7-Windows-x64-Portable.zip) | 解压全部文件后运行“小竹浏览器-R.exe” |
 
 应用未做开发者签名或 Apple 公证，系统可能提示无法验证发布者。下载后可用 Release 中的 `SHA256SUMS.txt` 核对文件。Windows 两种版本使用相同的用户数据目录。
 
