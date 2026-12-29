@@ -2,13 +2,13 @@
 
 在 macOS 和 Windows 上玩经典 Flash 网页游戏。每个档案都有独立的登录状态与缓存。可以在一个窗口里并排查看多个账号，也可以把常玩的组合存成工作区，下次一起打开。
 
-[下载最新版本](https://github.com/wma17/xiaozhu-browser-r/releases/latest) · [反馈问题](https://github.com/wma17/xiaozhu-browser-r/issues) · [许可证](LICENSE)
+[Mac 0.1.15](https://github.com/wma17/xiaozhu-browser-r/releases/tag/v0.1.15) · [Windows 0.1.7](https://github.com/wma17/xiaozhu-browser-r/releases/tag/v0.1.7) · [反馈问题](https://github.com/wma17/xiaozhu-browser-r/issues) · [许可证](LICENSE)
 
 ## 选哪个文件
 
 | 系统           | 下载                                                                                                                            | 使用方式                             |
 | -------------- | ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------ |
-| Apple 芯片 Mac | [macOS arm64](https://github.com/wma17/xiaozhu-browser-r/releases/download/v0.1.7/XiaozhuBrowser-R-0.1.7-macOS-arm64.dmg)       | 打开 dmg，把应用拖到“应用程序”       |
+| Apple 芯片 Mac | [macOS arm64](https://github.com/wma17/xiaozhu-browser-r/releases/download/v0.1.15/XiaozhuBrowser-R-0.1.15-macOS-arm64.dmg)     | 打开 dmg，把应用拖到“应用程序”       |
 | Windows x64    | [安装程序](https://github.com/wma17/xiaozhu-browser-r/releases/download/v0.1.7/XiaozhuBrowser-R-0.1.7-Windows-x64-Setup.exe)    | 双击安装到当前用户目录               |
 | Windows x64    | [免安装版](https://github.com/wma17/xiaozhu-browser-r/releases/download/v0.1.7/XiaozhuBrowser-R-0.1.7-Windows-x64-Portable.zip) | 解压全部文件后运行“小竹浏览器-R.exe” |
 
